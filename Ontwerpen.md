@@ -6,6 +6,8 @@
 
 <img width="330" alt="Schermafbeelding 2024-08-02 om 09 22 31" src="https://github.com/user-attachments/assets/49ac2c4d-e0c7-4d07-b825-9e6ddda4b462">
 
+<img width="300" alt="Schermafbeelding 2024-08-25 om 11 33 32" src="https://github.com/user-attachments/assets/41a8badc-55f8-4c17-acf0-c7c85ac1a751">
+
 
 ### Website 💍
 
